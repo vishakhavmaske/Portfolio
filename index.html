@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en" style="overflow-x: hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.3/css/bootstrap.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.3/js/bootstrap.min.js"></script>
+
+    <script
+      type="module"
+      src="https://unpkg.com/@splinetool/viewer@1.9.96/build/spline-viewer.js"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-elements"></div>
+
+    <!-- NAVBAR -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <div class="nav-logo" data-aos="zoom-in" data-aos-duration="1000">Portfolio</div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse flex-grow-0" id="navbarNav">
+          <ul class="navbar-nav gap-6 dropdown">
+            <li class="nav-item p-2" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item p-2" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item p-2" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+              <a class="nav-link" href="#skills">Skill</a>
+            </li>
+            <li class="nav-item p-2" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+              <a class="nav-link" href="#projects">Project</a>
+            </li>
+            <li class="nav-item p-2" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+            <li class="nav-item p-2 r" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+              <button class="nav-contact"><a href="./Vishakha_Maske_Resume.pdf" target="_blank">Resume</a></button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>  
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section id="home">
+      <div class="container h-100">
+        <div class="row h-100 align-items-center">
+          <div class="col content">
+            <h1 data-aos="fade-right" data-aos-duration="1000" data-aos-delay="800">Hi, I'm <br><span> Vishakha Maske </span></h1>
+            <div id="typediv" data-aos="fade-left" data-aos-duration="1000" data-aos-delay=><h2 id="typing"></h2></div>
+            <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">
+              B.Sc. Computer Science Graduate passionate about Web Development.
+            </p>
+            <div class="buttons" data-aos="zoom-out-right" data-aos-duration="1000" data-aos-delay="1300">
+              <button><a href="./Vishakha_Maske_Resume.pdf" download="Vishakha_Maske_Resume">Download Resume</a></button>
+              <button><a href="https://github.com/Vishakhavmaske?tab=repositories" target="_blank">View Projects</a></button>
+            </div>
+            <div class="social-icons" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+              <a class="fab fa-linkedin" href="https://www.linkedin.com/in/vishakha-maske-a93197315" target="_blank"></a>
+              <a class="fab fa-instagram" href="https://www.instagram.com/veb_creativity?igsh=c294ejU1M21lbWNz" target="_blank"></a>
+              <a class="fab fa-github" href="https://github.com/Vishakhavmaske" target="_blank"></a>
+            </div>
+          </div>
+          <div class="col bg-main-container">
+            <div class="bg-main">
+              <spline-viewer
+                url="https://prod.spline.design/BoWg-dch2T9e59sl/scene.splinecode"
+              ></spline-viewer>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="title">About Me</h2>
+      <p>
+        I am Vishakha Maske, a B.Sc. Computer Science graduate with CGPA 7.85
+        (A+ grade). I have knowledge of HTML, CSS, JavaScript, Java, SQL, DBMS,
+        GitHub and Excel. I enjoy building responsive and user-friendly
+        websites. My goal is to become a skilled software developer and work on
+        real-world projects in a professional environment.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills" class="reveal">
+      <h2>Skills</h2>
+
+      <div class="skills-container">
+        <div class="skill-card fa-brands fa-html5"> HTML</div>
+
+        <div class="skill-card fa-brands fa-css3-alt"> CSS</div>
+
+        <div class="skill-card fa-brands fa-js"> JavaScript</div>
+
+        <div class="skill-card fa-brands fa-bootstrap"> Bootstrap</div>
+
+        <div class="skill-card fa-brands fa-react"> React</div>
+
+        <div class="skill-card fa-brands fa-php"> PHP</div>
+
+        <div class="skill-card fa-solid fa-database"> MySQL</div>
+
+        <div class="skill-card fa-solid fa-file-excel"> Excel</div>
+
+        <div class="skill-card fa-brands fa-linux"> Linux</div>
+
+        <div class="skill-card fa-brands fa-java"> Java</div>
+      </div>
+    </section>
+    <!-- PROJECTS -->
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+
+      <div class="projects-container">
+        <div class="project-card">
+          <h3>Forest Website</h3>
+
+          <p>Responsive Website using HTML CSS JavaScript</p>
+
+          <a href="https://vishakhavmaske.github.io/Forest/" target="_blank"> Live Demo </a>
+        </div>
+
+        <div class="project-card">
+          <h3>Coffee Shop Website</h3>
+
+          <p>Responsive Coffee Shop Website using HTML CSS Bootstrap</p>
+
+          <a href="https://vishakhavmaske.github.io/coffeshop/" target="_blank"> Live Demo </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="reveal">
+      <h2>Contact Me</h2>
+      <p>Email : <b>Vishakhamaske@proton.me</b></p>
+    </section>
+
+    <footer>
+      <p>© 2026 Vishakha Maske</p>
+    </footer>
+
+    <button id="topBtn" class="fa-solid fa-up-long"></button>
+
+    <script src="script.js"></script>
+     
+      <script>
+  AOS.init({
+    duration: 1000, // global animation duration
+    once: true,     // whether animation should happen only once - while scrolling down
+  });
+</script>
+  
+   
+  </body>
+</html>
